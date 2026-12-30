@@ -1,0 +1,218 @@
+Country Code,Year,Population,unit,obs_status,decimal,indicator.id,indicator.value,country.id,Country
+IND,2025,1463865525.0,,,0,SP.POP.TOTL,"Population, total",IN,India
+CHN,2025,1406585000.0,,,0,SP.POP.TOTL,"Population, total",CN,China
+USA,2025,341784857.0,,,0,SP.POP.TOTL,"Population, total",US,United States
+IDN,2025,285721236.0,,,0,SP.POP.TOTL,"Population, total",ID,Indonesia
+PAK,2025,255219554.0,,,0,SP.POP.TOTL,"Population, total",PK,Pakistan
+NGA,2025,237527782.0,,,0,SP.POP.TOTL,"Population, total",NG,Nigeria
+BRA,2025,212812405.0,,,0,SP.POP.TOTL,"Population, total",BR,Brazil
+BGD,2025,175686899.0,,,0,SP.POP.TOTL,"Population, total",BD,Bangladesh
+RUS,2025,143513328.0,,,0,SP.POP.TOTL,"Population, total",RU,Russian Federation
+ETH,2025,135472051.0,,,0,SP.POP.TOTL,"Population, total",ET,Ethiopia
+MEX,2025,131946900.0,,,0,SP.POP.TOTL,"Population, total",MX,Mexico
+JPN,2025,123366734.0,,,0,SP.POP.TOTL,"Population, total",JP,Japan
+EGY,2025,118365995.0,,,0,SP.POP.TOTL,"Population, total",EG,"Egypt, Arab Rep."
+PHL,2025,116786962.0,,,0,SP.POP.TOTL,"Population, total",PH,Philippines
+COD,2025,112832473.0,,,0,SP.POP.TOTL,"Population, total",CD,"Congo, Dem. Rep."
+VNM,2025,101598527.0,,,0,SP.POP.TOTL,"Population, total",VN,Viet Nam
+IRN,2025,92417681.0,,,0,SP.POP.TOTL,"Population, total",IR,"Iran, Islamic Rep."
+TUR,2025,85878556.0,,,0,SP.POP.TOTL,"Population, total",TR,Turkiye
+DEU,2025,83522129.0,,,0,SP.POP.TOTL,"Population, total",DE,Germany
+THA,2025,71619863.0,,,0,SP.POP.TOTL,"Population, total",TH,Thailand
+TZA,2025,70545865.0,,,0,SP.POP.TOTL,"Population, total",TZ,Tanzania
+GBR,2025,69502000.0,,,0,SP.POP.TOTL,"Population, total",GB,United Kingdom
+FRA,2025,68997455.0,,,0,SP.POP.TOTL,"Population, total",FR,France
+ZAF,2025,64747319.0,,,0,SP.POP.TOTL,"Population, total",ZA,South Africa
+ITA,2025,58943146.0,,,0,SP.POP.TOTL,"Population, total",IT,Italy
+KEN,2025,57532493.0,,,0,SP.POP.TOTL,"Population, total",KE,Kenya
+MMR,2025,54850648.0,,,0,SP.POP.TOTL,"Population, total",MM,Myanmar
+COL,2025,53425635.0,,,0,SP.POP.TOTL,"Population, total",CO,Colombia
+KOR,2025,51684564.0,,,0,SP.POP.TOTL,"Population, total",KR,"Korea, Rep."
+SDN,2025,51662147.0,,,0,SP.POP.TOTL,"Population, total",SD,Sudan
+UGA,2025,51384894.0,,,0,SP.POP.TOTL,"Population, total",UG,Uganda
+ESP,2025,49359198.0,,,0,SP.POP.TOTL,"Population, total",ES,Spain
+DZA,2025,47435312.0,,,0,SP.POP.TOTL,"Population, total",DZ,Algeria
+IRQ,2025,47020774.0,,,0,SP.POP.TOTL,"Population, total",IQ,Iraq
+ARG,2025,45851378.0,,,0,SP.POP.TOTL,"Population, total",AR,Argentina
+AFG,2025,43844111.0,,,0,SP.POP.TOTL,"Population, total",AF,Afghanistan
+YEM,2025,41773878.0,,,0,SP.POP.TOTL,"Population, total",YE,"Yemen, Rep."
+CAN,2025,41651653.0,,,0,SP.POP.TOTL,"Population, total",CA,Canada
+AGO,2025,39040039.0,,,0,SP.POP.TOTL,"Population, total",AO,Angola
+UKR,2025,38980376.0,,,0,SP.POP.TOTL,"Population, total",UA,Ukraine
+MAR,2025,38430770.0,,,0,SP.POP.TOTL,"Population, total",MA,Morocco
+UZB,2025,37053428.0,,,0,SP.POP.TOTL,"Population, total",UZ,Uzbekistan
+SAU,2025,36973555.0,,,0,SP.POP.TOTL,"Population, total",SA,Saudi Arabia
+POL,2025,36415130.0,,,0,SP.POP.TOTL,"Population, total",PL,Poland
+MYS,2025,35977838.0,,,0,SP.POP.TOTL,"Population, total",MY,Malaysia
+MOZ,2025,35631653.0,,,0,SP.POP.TOTL,"Population, total",MZ,Mozambique
+GHA,2025,35064272.0,,,0,SP.POP.TOTL,"Population, total",GH,Ghana
+PER,2025,34576665.0,,,0,SP.POP.TOTL,"Population, total",PE,Peru
+MDG,2025,32740678.0,,,0,SP.POP.TOTL,"Population, total",MG,Madagascar
+CIV,2025,32711547.0,,,0,SP.POP.TOTL,"Population, total",CI,Cote d'Ivoire
+CMR,2025,29879337.0,,,0,SP.POP.TOTL,"Population, total",CM,Cameroon
+NPL,2025,29618118.0,,,0,SP.POP.TOTL,"Population, total",NP,Nepal
+VEN,2025,28516896.0,,,0,SP.POP.TOTL,"Population, total",VE,"Venezuela, RB"
+NER,2025,27917831.0,,,0,SP.POP.TOTL,"Population, total",NE,Niger
+AUS,2025,27611026.0,,,0,SP.POP.TOTL,"Population, total",AU,Australia
+PRK,2025,26571036.0,,,0,SP.POP.TOTL,"Population, total",KP,"Korea, Dem. People's Rep."
+SYR,2025,25731836.0,,,0,SP.POP.TOTL,"Population, total",SY,Syrian Arab Republic
+MLI,2025,25198821.0,,,0,SP.POP.TOTL,"Population, total",ML,Mali
+BFA,2025,24074580.0,,,0,SP.POP.TOTL,"Population, total",BF,Burkina Faso
+MWI,2025,22216120.0,,,0,SP.POP.TOTL,"Population, total",MW,Malawi
+ZMB,2025,21913874.0,,,0,SP.POP.TOTL,"Population, total",ZM,Zambia
+LKA,2025,21756000.0,,,0,SP.POP.TOTL,"Population, total",LK,Sri Lanka
+TCD,2025,21003705.0,,,0,SP.POP.TOTL,"Population, total",TD,Chad
+KAZ,2025,20843754.0,,,0,SP.POP.TOTL,"Population, total",KZ,Kazakhstan
+CHL,2025,19859921.0,,,0,SP.POP.TOTL,"Population, total",CL,Chile
+SOM,2025,19654739.0,,,0,SP.POP.TOTL,"Population, total",SO,"Somalia, Fed. Rep."
+ROU,2025,19042237.0,,,0,SP.POP.TOTL,"Population, total",RO,Romania
+SEN,2025,18931966.0,,,0,SP.POP.TOTL,"Population, total",SN,Senegal
+GTM,2025,18687881.0,,,0,SP.POP.TOTL,"Population, total",GT,Guatemala
+ECU,2025,18289896.0,,,0,SP.POP.TOTL,"Population, total",EC,Ecuador
+NLD,2025,18087118.0,,,0,SP.POP.TOTL,"Population, total",NL,Netherlands
+KHM,2025,17847982.0,,,0,SP.POP.TOTL,"Population, total",KH,Cambodia
+ZWE,2025,16950795.0,,,0,SP.POP.TOTL,"Population, total",ZW,Zimbabwe
+GIN,2025,15099727.0,,,0,SP.POP.TOTL,"Population, total",GN,Guinea
+BEN,2025,14814460.0,,,0,SP.POP.TOTL,"Population, total",BJ,Benin
+RWA,2025,14569341.0,,,0,SP.POP.TOTL,"Population, total",RW,Rwanda
+BDI,2025,14390003.0,,,0,SP.POP.TOTL,"Population, total",BI,Burundi
+BOL,2025,12581843.0,,,0,SP.POP.TOTL,"Population, total",BO,Bolivia
+TUN,2025,12348573.0,,,0,SP.POP.TOTL,"Population, total",TN,Tunisia
+SSD,2025,12188788.0,,,0,SP.POP.TOTL,"Population, total",SS,South Sudan
+BEL,2025,11919402.0,,,0,SP.POP.TOTL,"Population, total",BE,Belgium
+HTI,2025,11906095.0,,,0,SP.POP.TOTL,"Population, total",HT,Haiti
+JOR,2025,11520684.0,,,0,SP.POP.TOTL,"Population, total",JO,Jordan
+DOM,2025,11520487.0,,,0,SP.POP.TOTL,"Population, total",DO,Dominican Republic
+ARE,2025,11513149.0,,,0,SP.POP.TOTL,"Population, total",AE,United Arab Emirates
+PRT,2025,11405627.0,,,0,SP.POP.TOTL,"Population, total",PT,Portugal
+HND,2025,11005850.0,,,0,SP.POP.TOTL,"Population, total",HN,Honduras
+CUB,2025,10937203.0,,,0,SP.POP.TOTL,"Population, total",CU,Cuba
+CZE,2025,10912670.0,,,0,SP.POP.TOTL,"Population, total",CZ,Czechia
+TJK,2025,10786734.0,,,0,SP.POP.TOTL,"Population, total",TJ,Tajikistan
+PNG,2025,10762817.0,,,0,SP.POP.TOTL,"Population, total",PG,Papua New Guinea
+SWE,2025,10596620.0,,,0,SP.POP.TOTL,"Population, total",SE,Sweden
+GRC,2025,10369461.0,,,0,SP.POP.TOTL,"Population, total",GR,Greece
+AZE,2025,10243620.0,,,0,SP.POP.TOTL,"Population, total",AZ,Azerbaijan
+ISR,2025,10122800.0,,,0,SP.POP.TOTL,"Population, total",IL,Israel
+HUN,2025,9513965.0,,,0,SP.POP.TOTL,"Population, total",HU,Hungary
+AUT,2025,9206585.0,,,0,SP.POP.TOTL,"Population, total",AT,Austria
+CHE,2025,9087659.0,,,0,SP.POP.TOTL,"Population, total",CH,Switzerland
+BLR,2025,9082690.0,,,0,SP.POP.TOTL,"Population, total",BY,Belarus
+SLE,2025,8819794.0,,,0,SP.POP.TOTL,"Population, total",SL,Sierra Leone
+TGO,2025,8591626.0,,,0,SP.POP.TOTL,"Population, total",TG,Togo
+LAO,2025,7873046.0,,,0,SP.POP.TOTL,"Population, total",LA,Lao PDR
+TKM,2025,7618847.0,,,0,SP.POP.TOTL,"Population, total",TM,Turkmenistan
+HKG,2025,7498900.0,,,0,SP.POP.TOTL,"Population, total",HK,"Hong Kong SAR, China"
+LBY,2025,7458555.0,,,0,SP.POP.TOTL,"Population, total",LY,Libya
+KGZ,2025,7343064.0,,,0,SP.POP.TOTL,"Population, total",KG,Kyrgyz Republic
+PRY,2025,7013078.0,,,0,SP.POP.TOTL,"Population, total",PY,Paraguay
+NIC,2025,7007502.0,,,0,SP.POP.TOTL,"Population, total",NI,Nicaragua
+SRB,2025,6549901.0,,,0,SP.POP.TOTL,"Population, total",RS,Serbia
+COG,2025,6484437.0,,,0,SP.POP.TOTL,"Population, total",CG,"Congo, Rep."
+BGR,2025,6430284.0,,,0,SP.POP.TOTL,"Population, total",BG,Bulgaria
+SLV,2025,6365503.0,,,0,SP.POP.TOTL,"Population, total",SV,El Salvador
+SGP,2025,6111175.0,,,0,SP.POP.TOTL,"Population, total",SG,Singapore
+DNK,2025,6009169.0,,,0,SP.POP.TOTL,"Population, total",DK,Denmark
+LBN,2025,5849421.0,,,0,SP.POP.TOTL,"Population, total",LB,Lebanon
+LBR,2025,5731206.0,,,0,SP.POP.TOTL,"Population, total",LR,Liberia
+FIN,2025,5644426.0,,,0,SP.POP.TOTL,"Population, total",FI,Finland
+NOR,2025,5610870.0,,,0,SP.POP.TOTL,"Population, total",NO,Norway
+CAF,2025,5513282.0,,,0,SP.POP.TOTL,"Population, total",CF,Central African Republic
+OMN,2025,5494691.0,,,0,SP.POP.TOTL,"Population, total",OM,Oman
+IRL,2025,5475422.0,,,0,SP.POP.TOTL,"Population, total",IE,Ireland
+SVK,2025,5414429.0,,,0,SP.POP.TOTL,"Population, total",SK,Slovak Republic
+PSE,2025,5413596.0,,,0,SP.POP.TOTL,"Population, total",PS,West Bank and Gaza
+NZL,2025,5324700.0,,,0,SP.POP.TOTL,"Population, total",NZ,New Zealand
+MRT,2025,5315065.0,,,0,SP.POP.TOTL,"Population, total",MR,Mauritania
+CRI,2025,5152950.0,,,0,SP.POP.TOTL,"Population, total",CR,Costa Rica
+KWT,2025,4865298.0,,,0,SP.POP.TOTL,"Population, total",KW,Kuwait
+PAN,2025,4571189.0,,,0,SP.POP.TOTL,"Population, total",PA,Panama
+GEO,2025,3935766.0,,,0,SP.POP.TOTL,"Population, total",GE,Georgia
+HRV,2025,3874993.0,,,0,SP.POP.TOTL,"Population, total",HR,Croatia
+ERI,2025,3607003.0,,,0,SP.POP.TOTL,"Population, total",ER,Eritrea
+MNG,2025,3572835.0,,,0,SP.POP.TOTL,"Population, total",MN,Mongolia
+URY,2025,3384688.0,,,0,SP.POP.TOTL,"Population, total",UY,Uruguay
+PRI,2025,3184835.0,,,0,SP.POP.TOTL,"Population, total",PR,Puerto Rico (US)
+BIH,2025,3140095.0,,,0,SP.POP.TOTL,"Population, total",BA,Bosnia and Herzegovina
+NAM,2025,3092816.0,,,0,SP.POP.TOTL,"Population, total",NA,Namibia
+ARM,2025,3086600.0,,,0,SP.POP.TOTL,"Population, total",AM,Armenia
+LTU,2025,2889128.0,,,0,SP.POP.TOTL,"Population, total",LT,Lithuania
+QAT,2025,2873401.0,,,0,SP.POP.TOTL,"Population, total",QA,Qatar
+JAM,2025,2837077.0,,,0,SP.POP.TOTL,"Population, total",JM,Jamaica
+GMB,2025,2822093.0,,,0,SP.POP.TOTL,"Population, total",GM,"Gambia, The"
+GAB,2025,2593130.0,,,0,SP.POP.TOTL,"Population, total",GA,Gabon
+BWA,2025,2562122.0,,,0,SP.POP.TOTL,"Population, total",BW,Botswana
+MDA,2025,2377108.0,,,0,SP.POP.TOTL,"Population, total",MD,Moldova
+LSO,2025,2363325.0,,,0,SP.POP.TOTL,"Population, total",LS,Lesotho
+ALB,2025,2349622.0,,,0,SP.POP.TOTL,"Population, total",AL,Albania
+GNB,2025,2249515.0,,,0,SP.POP.TOTL,"Population, total",GW,Guinea-Bissau
+SVN,2025,2132979.0,,,0,SP.POP.TOTL,"Population, total",SI,Slovenia
+GNQ,2025,1938431.0,,,0,SP.POP.TOTL,"Population, total",GQ,Equatorial Guinea
+LVA,2025,1852831.0,,,0,SP.POP.TOTL,"Population, total",LV,Latvia
+MKD,2025,1820509.0,,,0,SP.POP.TOTL,"Population, total",MK,North Macedonia
+BHR,2025,1603260.0,,,0,SP.POP.TOTL,"Population, total",BH,Bahrain
+XKX,2025,1583956.0,,,0,SP.POP.TOTL,"Population, total",XK,Kosovo
+TLS,2025,1418517.0,,,0,SP.POP.TOTL,"Population, total",TL,Timor-Leste
+CYP,2025,1370754.0,,,0,SP.POP.TOTL,"Population, total",CY,Cyprus
+TTO,2025,1367764.0,,,0,SP.POP.TOTL,"Population, total",TT,Trinidad and Tobago
+EST,2025,1365370.0,,,0,SP.POP.TOTL,"Population, total",EE,Estonia
+SWZ,2025,1256174.0,,,0,SP.POP.TOTL,"Population, total",SZ,Eswatini
+MUS,2025,1243741.0,,,0,SP.POP.TOTL,"Population, total",MU,Mauritius
+DJI,2025,1184076.0,,,0,SP.POP.TOTL,"Population, total",DJ,Djibouti
+FJI,2025,933154.0,,,0,SP.POP.TOTL,"Population, total",FJ,Fiji
+COM,2025,882847.0,,,0,SP.POP.TOTL,"Population, total",KM,Comoros
+SLB,2025,838645.0,,,0,SP.POP.TOTL,"Population, total",SB,Solomon Islands
+GUY,2025,835986.0,,,0,SP.POP.TOTL,"Population, total",GY,Guyana
+BTN,2025,796682.0,,,0,SP.POP.TOTL,"Population, total",BT,Bhutan
+LUX,2025,686466.0,,,0,SP.POP.TOTL,"Population, total",LU,Luxembourg
+MAC,2025,685900.0,,,0,SP.POP.TOTL,"Population, total",MO,"Macao SAR, China"
+SUR,2025,639850.0,,,0,SP.POP.TOTL,"Population, total",SR,Suriname
+MNE,2025,623115.0,,,0,SP.POP.TOTL,"Population, total",ME,Montenegro
+MLT,2025,581252.0,,,0,SP.POP.TOTL,"Population, total",MT,Malta
+MDV,2025,529676.0,,,0,SP.POP.TOTL,"Population, total",MV,Maldives
+CPV,2025,527326.0,,,0,SP.POP.TOTL,"Population, total",CV,Cabo Verde
+BRN,2025,466330.0,,,0,SP.POP.TOTL,"Population, total",BN,Brunei Darussalam
+BLZ,2025,422924.0,,,0,SP.POP.TOTL,"Population, total",BZ,Belize
+BHS,2025,403033.0,,,0,SP.POP.TOTL,"Population, total",BS,"Bahamas, The"
+ISL,2025,391884.0,,,0,SP.POP.TOTL,"Population, total",IS,Iceland
+VUT,2025,335169.0,,,0,SP.POP.TOTL,"Population, total",VU,Vanuatu
+NCL,2025,295333.0,,,0,SP.POP.TOTL,"Population, total",NC,New Caledonia
+BRB,2025,282623.0,,,0,SP.POP.TOTL,"Population, total",BB,Barbados
+PYF,2025,282465.0,,,0,SP.POP.TOTL,"Population, total",PF,French Polynesia
+STP,2025,240254.0,,,0,SP.POP.TOTL,"Population, total",ST,Sao Tome and Principe
+WSM,2025,219306.0,,,0,SP.POP.TOTL,"Population, total",WS,Samoa
+LCA,2025,180149.0,,,0,SP.POP.TOTL,"Population, total",LC,St. Lucia
+GUM,2025,168999.0,,,0,SP.POP.TOTL,"Population, total",GU,Guam
+CHI,2025,168466.0,,,0,SP.POP.TOTL,"Population, total",JG,Channel Islands
+CUW,2025,157060.0,,,0,SP.POP.TOTL,"Population, total",CW,Curacao
+KIR,2025,136488.0,,,0,SP.POP.TOTL,"Population, total",KI,Kiribati
+SYC,2025,122730.0,,,0,SP.POP.TOTL,"Population, total",SC,Seychelles
+GRD,2025,117303.0,,,0,SP.POP.TOTL,"Population, total",GD,Grenada
+FSM,2025,113683.0,,,0,SP.POP.TOTL,"Population, total",FM,"Micronesia, Fed. Sts."
+ABW,2025,109545.0,,,0,SP.POP.TOTL,"Population, total",AW,Aruba
+VIR,2025,103792.0,,,0,SP.POP.TOTL,"Population, total",VI,Virgin Islands (U.S.)
+TON,2025,103742.0,,,0,SP.POP.TOTL,"Population, total",TO,Tonga
+VCT,2025,99924.0,,,0,SP.POP.TOTL,"Population, total",VC,St. Vincent and the Grenadines
+ATG,2025,94209.0,,,0,SP.POP.TOTL,"Population, total",AG,Antigua and Barbuda
+IMN,2025,84118.0,,,0,SP.POP.TOTL,"Population, total",IM,Isle of Man
+AND,2025,82904.0,,,0,SP.POP.TOTL,"Population, total",AD,Andorra
+CYM,2025,75844.0,,,0,SP.POP.TOTL,"Population, total",KY,Cayman Islands
+DMA,2025,65871.0,,,0,SP.POP.TOTL,"Population, total",DM,Dominica
+BMU,2025,64555.0,,,0,SP.POP.TOTL,"Population, total",BM,Bermuda
+GRL,2025,56831.0,,,0,SP.POP.TOTL,"Population, total",GL,Greenland
+FRO,2025,54862.0,,,0,SP.POP.TOTL,"Population, total",FO,Faroe Islands
+KNA,2025,46922.0,,,0,SP.POP.TOTL,"Population, total",KN,St. Kitts and Nevis
+TCA,2025,46855.0,,,0,SP.POP.TOTL,"Population, total",TC,Turks and Caicos Islands
+ASM,2025,46029.0,,,0,SP.POP.TOTL,"Population, total",AS,American Samoa
+SXM,2025,43923.0,,,0,SP.POP.TOTL,"Population, total",SX,Sint Maarten (Dutch part)
+MNP,2025,43541.0,,,0,SP.POP.TOTL,"Population, total",MP,Northern Mariana Islands
+LIE,2025,41057.0,,,0,SP.POP.TOTL,"Population, total",LI,Liechtenstein
+GIB,2025,40126.0,,,0,SP.POP.TOTL,"Population, total",GI,Gibraltar
+VGB,2025,39732.0,,,0,SP.POP.TOTL,"Population, total",VG,British Virgin Islands
+MCO,2025,38341.0,,,0,SP.POP.TOTL,"Population, total",MC,Monaco
+MHL,2025,36282.0,,,0,SP.POP.TOTL,"Population, total",MH,Marshall Islands
+SMR,2025,34109.0,,,0,SP.POP.TOTL,"Population, total",SM,San Marino
+MAF,2025,24941.0,,,0,SP.POP.TOTL,"Population, total",MF,St. Martin (French part)
+PLW,2025,17663.0,,,0,SP.POP.TOTL,"Population, total",PW,Palau
+NRU,2025,12025.0,,,0,SP.POP.TOTL,"Population, total",NR,Naoero
+TUV,2025,9492.0,,,0,SP.POP.TOTL,"Population, total",TV,Tuvalu
